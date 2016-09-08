@@ -15,7 +15,8 @@ Calendar:
 
 To add a Google calendar, click on 'Calendar settings' in the drop-down menu of the calendar in Google. Scroll down the page and find the 'Calendar Address'.  The ID is of the format: xxxx@group.calendar.google.com or xxxx@gmail.com. The Calendar ID is shown highlighted in the image below.
 
-(./images/calendar-id.png)
+
+![Calendar ID](https://raw.githubusercontent.com/c4sc/arividam/master/wiki/images/calendar-id.png)
 
 Within Arividam admin, under 'GOOGLE CALENDARS' click on 'Add another Google calendar' and copy this ID to the 'Calendar id' field.
 
